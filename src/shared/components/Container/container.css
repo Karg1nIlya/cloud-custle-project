@@ -1,0 +1,12 @@
+.container {
+    width: 100%;
+    max-width: var(--width-full);
+    padding: 0 2rem;
+    margin: 0 auto;
+}
+
+@media (max-width: 23.4375rem) {
+    .container {
+        padding: 0 1rem;
+    }
+}

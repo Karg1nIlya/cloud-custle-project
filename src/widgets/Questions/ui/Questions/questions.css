@@ -1,0 +1,17 @@
+.questions__title {
+    text-align: center;
+}
+
+.questions__items {
+    margin-top: 2.8125rem;
+}
+
+@media (max-width: 48rem) {
+    .questions__title {
+        text-align: start;
+    }
+
+    .questions__items {
+        margin-top: 1.25rem;
+    }
+}

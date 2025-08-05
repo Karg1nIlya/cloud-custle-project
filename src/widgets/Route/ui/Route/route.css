@@ -1,0 +1,14 @@
+.route__title, .route__subtitle {
+    text-align: center;
+}
+
+.route__subtitle {
+    max-width: 66.78rem;
+    margin: 1.25rem auto 2.5rem auto;
+}
+
+@media (max-width: 48rem) {
+    .route__subtitle {
+        margin-bottom: 1.25rem;
+    }
+}

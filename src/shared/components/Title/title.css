@@ -1,0 +1,42 @@
+.title {
+    width: 100%;
+    font-weight: 500;
+}
+
+h1 {
+    font-size: 3.275rem;
+}
+
+h2 {
+    font-size: 2.625rem;
+}
+
+h3 {
+    font-size: 1.875rem;
+    line-height: 2rem;
+}
+
+@media (max-width: 48rem) {
+    h1 {
+        font-size: 2.375rem;
+    }
+    
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    h3 {
+        font-size: 1.375rem;
+        line-height: 100%;
+    }
+}
+
+@media (max-width: 23.4375rem) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.75rem;
+    }
+}

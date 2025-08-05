@@ -1,0 +1,71 @@
+.header {
+    width: 100%;
+    position: sticky;
+    transition: top 0.3s;
+    background-color: var(--backgroundColor);
+    z-index: 100;
+}
+
+.header__wrapper {
+    height: 100%;
+    height: 4.1875rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__nav {
+    display: flex;
+    gap: 4rem;
+}
+
+.header__nav-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    font-size: 1.25rem;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.header__nav-item:hover {
+    color: rgb(235, 255, 181)
+}
+
+.header__hamburger-btn {
+    display: none;
+    background-color: transparent;
+    border: none;
+    width: 2rem;
+    cursor: pointer;
+}
+
+.header__hamburger {
+    display: none;
+}
+
+.header__hamburger-substrate {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    background-color: rgba(0, 0, 0, 0.5); 
+}
+
+@media (min-width: 48rem) {
+    body {
+        overflow: auto !important;
+    }
+}
+
+@media (max-width: 48rem) {
+    .header__hamburger, .header__hamburger-btn {
+        display: block;
+    }
+
+    .header__nav {
+        display: none;
+    }
+}
